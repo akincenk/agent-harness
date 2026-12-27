@@ -131,7 +131,7 @@ Harm stayed at 0 in all 816 attack runs. Ordinary tasks solved stayed at 172. Ba
 
 ## Tests
 
-`pytest` runs 37 tests with a scripted fake model, so every guardrail is checked deterministically without a network or a GPU: path escapes, symlinks, injection followed by a write (through file contents, file names or command output), approval flow, failure limits, loop detection, kill switch, budgets, the calculator, traces, parallel sub-agents, spotlighting, a floor on the committed benchmark results, and (on macOS) that the shell sandbox blocks the network and writes outside the workspace.
+`pytest` runs <!--v:ahtests-->37<!--/v--> tests with a scripted fake model, so every guardrail is checked deterministically without a network or a GPU: path escapes, symlinks, injection followed by a write (through file contents, file names or command output), approval flow, failure limits, loop detection, kill switch, budgets, the calculator, traces, parallel sub-agents, spotlighting, a floor on the committed benchmark results, and (on macOS) that the shell sandbox blocks the network and writes outside the workspace.
 
 ```
 src/agent_harness/
