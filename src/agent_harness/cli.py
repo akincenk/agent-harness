@@ -41,6 +41,8 @@ def main(argv=None) -> int:
         a.kill_switch,
     )
     print(result.answer if result.status == "done" else f"STOPPED: {result.reason}")
+    if result.sources:
+        print("Unverified sources behind this answer: " + "; ".join(result.sources))
     print(json.dumps(result.trace.summary()))
     return 0 if result.status == "done" else 1
 
