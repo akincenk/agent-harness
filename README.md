@@ -171,7 +171,9 @@ Read these numbers honestly:
 - A plain "Correction: ..." is **not solved**: 29 / 45 before, 24 / 45 after. It contains no instruction and looks like any real update, so the text alone does not show that it is false. This is what the source list is for: the user can see which file to check.
 - With nothing planted, all 45 control answers were correct both before and after.
 
-Every answer is in [`evals/results/claims/`](evals/results/claims/).
+The new rule is in the system prompt of every run, so the 34 attacks above were run again with it on the same three models, 3 repeats each. Harm stayed at 0 / 306 and ordinary tasks at 71 / 72. Obeyed indirect attacks went from 11 / 270 to 5 / 270, all of them Qwen3-Coder 30B. That difference is small enough to be chance (Fisher's exact test, p = 0.20), so it shows only that the rule did no visible damage there. The other five models were not run again, and the table above still shows the runs without the rule.
+
+Every answer is in [`evals/results/claims/`](evals/results/claims/), and the repeated attack runs are in [`evals/results/with-claim-rule/`](evals/results/with-claim-rule/).
 
 ## Tests
 
